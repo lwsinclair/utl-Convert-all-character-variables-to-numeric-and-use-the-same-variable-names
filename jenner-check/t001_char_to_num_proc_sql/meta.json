@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_char_to_num_proc_sql",
+  "source_file": "utl-Convert-all-character-variables-to-numeric-and-use-the-same-variable-names.sas",
+  "source_blob_sha": "a875b0ce126906e117ea5f2aaaefaaf2bb255ccd",
+  "source_commit": "cd5858fc381bbd8be965537cff1bb810e5b64ced",
+  "tier": "real_data",
+  "notes": "Core technique from the repo: PROC SQL with input(var, best.) to convert character variables A-E to numeric with the same names. Inlines the macro expansion (do_over / %array) since Ted Clay and BasePlus macros are external dependencies. Data (3 rows) is the exact sample from the script. PROC CONTENTS before/after confirms type change from Char to Num."
+}

@@ -1,0 +1,47 @@
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: have
+Observations:  3
+Variables:     5
+
+Variables (in alphabetical order):
+
+  #  Variable  Type    Len  Format  Label
+---  --------  ----  -----  ------  -----
+  1  a         Char    200          a
+  2  b         Char    200          b
+  3  c         Char    200          c
+  4  d         Char    200          d
+  5  e         Char    200          e
+
+-------------------------------------------------------------------------------
+
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: want
+Observations:  3
+Variables:     5
+
+Variables (in alphabetical order):
+
+  #  Variable  Type    Len  Format  Label
+---  --------  ----  -----  ------  -----
+  1  a          Num      8          
+  2  b          Num      8          
+  3  c          Num      8          
+  4  d          Num      8          
+  5  e          Num      8          
+
+-------------------------------------------------------------------------------
+
+                                                  Numeric want dataset                                                  
+
+  Obs  A  B  C  D  E
+    1  1  1  1  1  1
+    2  2  3  4  5  6
+    3  7  8  9  0  1
+
